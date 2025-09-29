@@ -1,0 +1,12 @@
+DesktopResponsive={"1009":{
+"pageLayer":{"w":1009,"h":662,"bgColor":"#ffffff"}
+,
+"image1376":{"x":0,"y":0,"w":1014,"h":662,"bOffBottom":0,"i":"images/satwa_mini_zoo_balangan_2_.png"}
+,
+"RCDResetQuestion":function(){
+try{if(window.dragMgr)window.dragMgr.clearDropZones();}catch(e){if(e&&e.message)console.log(e.message);}
+}
+,
+"RCDResultResize":function(){}
+,"preload":['images/satwa_mini_zoo_balangan_2_.png']
+}}
